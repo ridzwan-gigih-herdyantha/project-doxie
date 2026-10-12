@@ -6,9 +6,9 @@ namespace App\Http\Controllers;
  * @OA\Info(
  *     title="Doxie AI API",
  *     version="1.0.0",
- *     description="AI Document Q&A SaaS - Upload PDF dan chat dengan dokumen via RAG",
+ *     description="AI Document Q&A SaaS — Upload PDFs and chat with your documents via RAG.",
  *
- *     @OA\Contact(email="you@example.com")
+ *     @OA\Contact(email="hello@doxie.ai")
  * )
  *
  * @OA\Server(

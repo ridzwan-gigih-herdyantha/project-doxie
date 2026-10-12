@@ -2,9 +2,9 @@
     "openapi": "3.0.0",
     "info": {
         "title": "Doxie AI API",
-        "description": "AI Document Q&A SaaS - Upload PDF dan chat dengan dokumen via RAG",
+        "description": "AI Document Q&A SaaS — Upload PDFs and chat with your documents via RAG.",
         "contact": {
-            "email": "you@example.com"
+            "email": "hello@doxie.ai"
         },
         "version": "1.0.0"
     },
